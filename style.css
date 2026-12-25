@@ -131,7 +131,7 @@
     width: 80px;
 }
 .op-2{
-    height:40px;
+    height:400px;
     width: 80px;
 }
 .op-3{
@@ -173,4 +173,311 @@
 .op-12{
     height:40px;
     width: 80px;
+}
+/* Hero-Section */
+ 
+ .hero-section {
+  position: relative;
+  background: #e3e6e6;
+  padding: 16px;
+  overflow: hidden;
+}
+
+/* Side Arrows */
+.hero-arrow {
+  position: absolute;
+  top: 120px;
+  z-index: 5;
+  background: rgba(255, 255, 255, 0.85);
+  border: none;
+  font-size: 24px;
+  padding: 16px 12px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+.left-arrow { left: 10px; }
+.right-arrow { right: 10px; }
+
+/* Horizontal Banner Row */
+.hero-banners {
+  display: flex;
+  gap: 12px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  padding-bottom: 12px;
+}
+
+.banner-card {
+  min-width: 280px;
+  height: 220px;
+  border-radius: 8px;
+  padding: 16px;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  flex-shrink: 0;
+  overflow: hidden;
+}
+
+.banner-card h3 {
+  font-size: 22px;
+  margin-bottom: 4px;
+}
+
+.banner-card p {
+  font-size: 14px;
+  opacity: 0.95;
+}
+
+/* .banner-card img {
+  width: 100%;
+  height: 110px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-top: 8px;
+} */
+
+.green {
+    background-color:green;
+    background-image: url("box4_image.jpg");
+    background-size: cover;
+
+}
+/* { background: linear-gradient(135deg, #2b9348, #55a630); } */
+.orange { background: linear-gradient(135deg, #e85d04, #f48c06); }
+.orange-dark { background: linear-gradient(135deg, #dc2f02, #e85d04); }
+.green-dark { background: linear-gradient(135deg, #1b7a3d, #2d6a4f); }
+
+/* Bottom 4-Column Deal Cards */
+.deal-cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-top: 12px;
+}
+
+.deal-box {
+  background: #fff;
+  padding: 16px;
+  border-radius: 6px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 280px;
+}
+
+.deal-box h3 {
+  font-size: 18px;
+  color: #0f1111;
+  margin-bottom: 12px;
+}
+
+.deal-box img {
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.deal-box a {
+  margin-top: 10px;
+  color: #007185;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+.deal-box a:hover {
+  color: #c7511f;
+  text-decoration: underline;
+  font-size: 5px;
+}
+
+/* Under ₹99 / Under ₹199 Split Boxes */
+.split-offers {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  height: 170px;
+}
+
+.offer-badge {
+  background: #ff6200;
+  color: #fff;
+  border-radius: 6px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 18px;
+}
+
+.offer-badge span {
+  font-size: 28px;
+}
+/* 4-Column 2x2 Grid Cards */
+.deals-grid {
+  background: #d6dada;
+  padding: 0 16px 24px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.grid-card {
+  background: #d6d2d2;
+  padding: 16px;
+  border-radius: 4px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.grid-card h3 {
+  font-size: 18px;
+  color: #0f1111;
+  margin-bottom: 12px;
+}
+
+.mini-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.mini-img {
+  width: 100%;
+  height: 110px;
+  border-radius: 4px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-color: #e9f3f3;
+}
+
+.mini-item p {
+  font-size: 12px;
+  color: #0f1212;
+  margin-top: 4px;
+}
+
+.grid-card a {
+  margin-top: 12px;
+  color: #017185;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+.grid-card a:hover {
+  color: #c95320;
+  text-decoration: underline;
+}
+
+/* CSS Background */
+.m-clocks   { background-image: url("./box1_image.jpg"); }
+.m-pillows  { background-image: url("./box2_image.jpg"); }
+.m-mats     { background-image: url("./box3_image.jpg"); }
+.m-candles  { background-image: url("./box4_image.jpg"); }
+.m-party    { background-image: url("./box5_image.jpg"); }
+.m-bday     { background-image: url("./box6_image.jpg"); }
+.m-invite   { background-image: url("./box7_image.jpg"); }
+.m-noise    { background-image: url("./box8_image.jpg"); }
+
+/* Footer */
+.amazon-footer {
+  color: #fcf1f1;
+  font-family: Arial, sans-serif;
+}
+
+.back-to-top {
+  display: block;
+  text-align: center;
+  background: #37475a;
+  color: #fbfcff;
+  text-decoration: none;
+  padding: 14px;
+  font-size: 13px;
+}
+
+.back-to-top:hover {
+  background: #4d5e72;
+}
+
+.footer-links {
+  background: #232f3e;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  padding: 40px 10%;
+}
+
+.footer-col h4 {
+  font-size: 15px;
+  margin-bottom: 12px;
+}
+
+.footer-col a {
+  display: block;
+  color: #ddd;
+  text-decoration: none;
+  font-size: 13px;
+  margin-bottom: 8px;
+}
+
+.footer-col a:hover {
+  text-decoration: underline;
+}
+
+.footer-mid {
+  background: #232f3e;
+  border-top: 1px solid #3a4553;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+}
+
+.footer-logo {
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: -1px;
+}
+
+.footer-btns button {
+  background: transparent;
+  color: #ddd;
+  border: 1px solid #848688;
+  padding: 6px 14px;
+  border-radius: 3px;
+  margin-left: 8px;
+  cursor: pointer;
+}
+
+.footer-bottom {
+  background: #131a22;
+  padding: 30px 10%;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  font-size: 12px;
+}
+
+.footer-bottom div {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.footer-bottom span {
+  color: #6e6e6e;
+}
+
+@media (max-width: 900px) {
+  .deals-grid,
+  .footer-links,
+  .footer-bottom {
+    grid-template-columns: repeat(2, 1fr);
+  }
 }
