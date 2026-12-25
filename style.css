@@ -239,9 +239,11 @@
 } */
 
 .green {
+    height:279px;
+    width:200px;
     background-color:green;
-    background-image: url("box4_image.jpg");
-    background-size: cover;
+    background-image: url("green_firstimage.jpg");
+    background-size:contain;
 
 }
 /* { background: linear-gradient(135deg, #2b9348, #55a630); } */
