@@ -1,0 +1,181 @@
+*{
+    font-family: arial;
+    margin:0;
+    border:border-box;
+}
+.navbar{
+    background-color: #0f1111;
+    height:70px;
+    color: white;
+    display:flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.nav-logo{
+    height: 50px;
+    width: 166px;
+}
+.logo{
+    background-image: url(amazon-seeklogo.png);
+    background-size: cover;
+    height: 50px;
+    width: 100%;
+}
+.border{
+    border: 1.5px solid transparent;
+}
+.border:hover{
+    border: 1.5px solid white;
+}
+/** Box2 **/
+.nav-address{
+    height: 50px;
+    width: 100px;
+}
+.add-icon{
+    display:flex;
+    align-items: center;
+}
+.add-first{
+    color:#9ca0a0;
+    font-size: 0.85rem;
+    margin-left: 10px;
+}
+.add-second{
+    font-size: 14px;
+    font-weight: 700;
+    margin-left:5px;
+}
+/** BOX 3 **/
+.nav-search{
+    display:flex;
+}
+.search-options{
+    height:36px;
+    max-width: fit-content;
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+}
+.search-input{
+    height:30px;
+    width:510px;
+}
+.search-icon{
+    background-color: rgb(238, 179, 19);
+    height: 36px;
+    width:30px;
+    text-align: center;
+    font-size: 25px;
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+}
+/** BOX 4 **/
+.nav-signin{
+    height: 50px;
+    width: 110px;
+}
+.first-line{
+    color: #9ca0a0;
+    font-size: 0.85rem;
+}
+.second-line{
+    font-weight: 700;
+    font-size: 1rem;
+}
+/** BOX 5 **/
+.nav-return{
+    height:50px;
+    width:79px;
+}
+.line-1{
+    font-weight: 700;
+}
+.line-2{
+    font-weight: 700;
+}
+/** BOX 6 **/
+.nav-cart{
+    height: 50px;
+    width: 85px;
+}
+
+.cart-icon{
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    font-size: 25px;
+}
+/** Pannel **/
+.pannel{
+    height: 40px;
+    background-color: #222f3d;
+    display: flex;
+}
+.all-icon{
+    height:40px;
+    width: 58px;
+    color: white;
+    font-size: 1.3rem;
+    display:flex;
+}
+.pannel-ops{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.85rem;
+    color: white;
+
+}
+.op-1{
+    height:40px;
+    width: 80px;
+}
+.op-2{
+    height:400px;
+    width: 80px;
+}
+.op-3{
+    height:40px;
+    width: 80px;
+}
+.op-4{
+    height:40px;
+    width: 80px;
+}
+.op-5{
+    height:40px;
+    width: 80px;
+}
+.op-6{
+    height:40px;
+    width: 80px;
+}
+.op-7{
+    height:40px;
+    width: 80px;
+}
+.op-8{
+    height:40px;
+    width: 80px;
+}
+.op-9{
+    height:40px;
+    width: 80px;
+}
+.op-10{
+    height:40px;
+    width: 80px;
+}
+.op-11{
+    height:40px;
+    width: 80px;
+}
+.op-12{
+    height:40px;
+    width: 80px;
+}
+/* Hero-Section */
+ .green{
+    background-image: url(green_banner_image.avif);
+    background-size: 600px;
+ }
