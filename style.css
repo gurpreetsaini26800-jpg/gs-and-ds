@@ -16,10 +16,14 @@
     width: 166px;
 }
 .logo{
-    background-image: url(amazon-seeklogo.png);
+    background-image: url(amazon2logo1.jpg);
     background-size: cover;
     height: 50px;
     width: 100%;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    justify-items: center;
 }
 .border{
     border: 1.5px solid transparent;
