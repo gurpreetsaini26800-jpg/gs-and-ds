@@ -251,9 +251,27 @@
 
 }
 /* { background: linear-gradient(135deg, #2b9348, #55a630); } */
-.orange { background: linear-gradient(135deg, #e85d04, #f48c06); }
-.orange-dark { background: linear-gradient(135deg, #dc2f02, #e85d04); }
-.green-dark { background: linear-gradient(135deg, #1b7a3d, #2d6a4f); }
+.orange { 
+  background-image: url("second_red_image.jpg");
+  height:279px;
+  width:200px;
+  background-size:contain;
+  /* background: linear-gradient(135deg, #e85d04, #f48c06); */
+}
+.orange-dark {
+  background-image: url("trimmer3rd_image.jpg");
+  height:279px;
+  width:200px;
+  background-size:contain; 
+  /* background: linear-gradient(135deg, #dc2f02, #e85d04); */
+}
+.green-dark {
+  background-image: url("second_red_image.jpg");
+  height:279px;
+  width:200px;
+  background-size:contain;
+   /* background: linear-gradient(135deg, #1b7a3d, #2d6a4f);  */
+}
 
 /* Bottom 4-Column Deal Cards */
 .deal-cards {
@@ -278,14 +296,13 @@
   color: #0f1111;
   margin-bottom: 12px;
 }
-
-.deal-box img {
-  width: 100%;
-  height: 170px;
-  object-fit: cover;
-  border-radius: 4px;
+.box-299{
+   background-image: url("hero images/end_year_details.avif");
+   background-repeat: no-repeat;
+   height:279px;
+   width:100%;
+   background-size:contain;
 }
-
 .deal-box a {
   margin-top: 10px;
   color: #007185;
@@ -307,20 +324,33 @@
   height: 170px;
 }
 
-.offer-badge {
-  background: #ff6200;
-  color: #fff;
+.offer-badge1{
+  background-image: url("at-99.jpg");
+  height: 100%;
+  width: 100%;
   border-radius: 6px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-weight: 700;
-  font-size: 18px;
+  background-size: contain;
 }
-
-.offer-badge span {
-  font-size: 28px;
+.offer-badge2{
+  background-image: url("at-199.jpg");
+  height: 100%;
+  width: 100%;
+  border-radius: 6px;
+  background-size: contain;
+}
+.office-elec{
+  background-image: url("offic-elec.jpg");
+  background-size: contain;
+  background-repeat: no-repeat;
+  height: 279px;
+  width: 100%;
+}
+.winter-pack{
+  background-image: url("winter-pack.jpg");
+  background-size: contain;
+  background-repeat: no-repeat;
+  height: 279px;
+  width: 100%;
 }
 /* 4-Column 2x2 Grid Cards */
 .deals-grid {
@@ -356,7 +386,7 @@
   width: 100%;
   height: 110px;
   border-radius: 4px;
-  background-size: cover;
+  background-size: contain;
   background-position: center;
   background-repeat: no-repeat;
   background-color: #e9f3f3;
@@ -381,15 +411,22 @@
 }
 
 /* CSS Background */
-.m-clocks   { background-image: url("./box1_image.jpg"); }
-.m-pillows  { background-image: url("./box2_image.jpg"); }
-.m-mats     { background-image: url("./box3_image.jpg"); }
-.m-candles  { background-image: url("./box4_image.jpg"); }
-.m-party    { background-image: url("./box5_image.jpg"); }
-.m-bday     { background-image: url("./box6_image.jpg"); }
-.m-invite   { background-image: url("./box7_image.jpg"); }
-.m-noise    { background-image: url("./box8_image.jpg"); }
-
+.m-clocks   { background-image: url("wallclock.jpg"); }
+.m-pillows  { background-image: url("pillows.jpg"); }
+.m-mats     { background-image: url("floormats.jpg"); }
+.m-candles  { background-image: url("candles.jpg"); }
+.m-party    { background-image: url("startingat_79.jpg"); }
+.m-bday     { background-image: url("starting_at_89.jpg"); }
+.m-invite   { background-image: url("starting_129.jpg"); }
+.m-noise    { background-image: url("starting_59.jpg"); }
+.m-cycles   {background-image: url("starting_99_cycle.jpg");}
+.m-cricket  {background-image: url("starting_249.jpg");}
+.m-racquet  {background-image: url("starting_299.jpg");}
+.m-fitness  {background-image: url("starting_149.jpg");}
+.m-lipstick {background-image: url("lipsticks.jpg");}
+.m-kajal    {background-image: url("kajal.jpg");}
+.m-found    {background-image: url("found.jpg");}
+.m-kits     {background-image: url("kits.jpg");}
 /* Footer */
 .amazon-footer {
   color: #fcf1f1;
